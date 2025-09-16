@@ -13,7 +13,7 @@ var current_year= new Date().getFullYear();
 year.textContent=current_year
 
 
- const messages = ["Merhaba!","hello!","Halo", "hamzan.com", "hamza nuriddinov"];
+ const messages = ["hello world!", "hamzan.com", "hamza nuriddinov"];
   const label = document.getElementById("main-label");
 
   let messageIndex = 0;
