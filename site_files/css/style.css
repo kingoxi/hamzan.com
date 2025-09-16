@@ -1,0 +1,268 @@
+:root {
+    --color-white: #F9F7F7;
+    --color-light-blue: #DBE2EF;
+    --color-blue: #3F72AF;
+    --color-black: #112D4E;
+}
+
+@font-face {
+    font-family: Hogwarts;
+    src: url("../fonts/Hogwarts.ttf");
+}
+
+@font-face {
+    font-family: Dragon;
+    src: url("../fonts/DragonHunter.otf");
+}
+
+.tagesschrift-regular {
+    font-family: "Tagesschrift", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.def-font {
+    font-family: Tagesschrift;
+}
+
+.dragon {
+    font-family: DragonHunter;
+}
+
+.hogwarts {
+    font-family: Hogwarts;
+}
+
+* {
+    font-family: dragon;
+    color: #112D4E;
+    transition: all 0.8s;
+}
+
+
+
+ul {
+    text-decoration: none;
+    list-style: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:target {
+    scroll-margin-top: 3rem;
+}
+
+body {
+    background-image: url("../images/gif-1.gif");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    width: 100%;
+    height: 90px;
+    margin-top: 20px;
+}
+
+a {
+    text-decoration: none;
+    transition: 600ms;
+    color: #112D4E;
+}
+
+a:hover {
+    text-decoration: none;
+    color: var(--color-blue);
+}
+
+.menu a:hover {
+    text-decoration: none;
+    color: var(--color-blue);
+    font-size: 1.7rem;
+}
+
+.head {
+    width: 800px;
+    height: 100%;
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    display: flex;
+    justify-content: center;
+    border: 2px solid #112D4E;
+    border-radius: 15px;
+}
+
+.menu {
+    height: 100%;
+    width: 700px;
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 0;
+}
+
+.this {
+    color: var(--color-blue);
+    font-size: 1.7rem;
+}
+
+section {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.main-content {
+    height: 80vh;
+    width: 80%;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.second-content {
+    height: 90vh;
+    width: 80%;
+    justify-content: start;
+    align-items: center;
+    padding-top: 80px;
+
+}
+
+.project-box {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.project-box .col {
+    width: 100%;
+}
+
+.project-card {
+    width: 100%;
+    height: 220px;
+    border: 2px solid #112D4E;
+    -webkit-backdrop-filter: blur(15px);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.project-img {
+    width: 100%;
+    height: 85%;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+
+}
+
+.project-text {
+    width: 100%;
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.third-content {
+    height: 90vh;
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 80px;
+}
+
+.third-content .row {
+    width: 100%;
+}
+
+.my-img {
+    width: 300px;
+    height: 300px;
+    border: 1px solid #112D4E;
+    margin-bottom: 20px;
+    border-radius: 15px;
+}
+
+.my-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-me {
+    padding: 10px;
+    border-radius: 15px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+
+.content {
+    margin-bottom: 50px;
+    border: 2px solid #112D4E;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+#main-label {
+    z-index: 999;
+    font-size: 5rem;
+    padding-left: 10px;
+    height: fit-content;
+    font-family: Hogwarts;
+    padding-right: 10px;
+    white-space: nowrap;
+    letter-spacing: 5px;
+    border-right: 3px solid #F9F7F7;
+    /* imleç efekti */
+    overflow: hidden;
+    border-bottom: 2px solid #F9F7F7;
+    border-bottom-right-radius: 15px;
+}
+
+.text-bg {
+    z-index: -1;
+    position: absolute;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    height: 150px;
+}
+
+.footer-box {
+    font-size: 1.8rem;
+    width: 100%;
+    height: 200px;
+    border-top: 2px solid #F9F7F7;
+    color: var(--color-white);
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: 3px;
+}
+
+.footer-box p {
+    text-align: center;
+}
